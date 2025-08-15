@@ -1,0 +1,9 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2010,A,0,Based on both users and non-users of contraceptive,"DHS 2021. UNFPA Global Database, 2025.",SH_FPL_INFM,854,F,Y15T49,PT,2025-03-10T00:00:00,2021,20.3
+2021,A,0,Based on both users and non-users of contraceptive,"DHS 2021. UNFPA Global Database, 2025.",SH_FPL_INFM,854,F,Y15T49,PT,2025-03-10T00:00:00,2021,11.6
+2010,A,0,Based on both users and non-users of contraceptive,"DHS 2021. UNFPA Global Database, 2025.",SH_FPL_INFMCU,854,F,Y15T49,PT,2025-03-10T00:00:00,2021,91.0
+2021,A,0,Based on both users and non-users of contraceptive,"DHS 2021. UNFPA Global Database, 2025.",SH_FPL_INFMCU,854,F,Y15T49,PT,2025-03-10T00:00:00,2021,55.8
+2010,A,0,Based on both users and non-users of contraceptive,"DHS 2021. UNFPA Global Database, 2025.",SH_FPL_INFMRH,854,F,Y15T49,PT,2025-03-10T00:00:00,2021,31.5
+2021,A,0,Based on both users and non-users of contraceptive,"DHS 2021. UNFPA Global Database, 2025.",SH_FPL_INFMRH,854,F,Y15T49,PT,2025-03-10T00:00:00,2021,32.6
+2010,A,0,Based on both users and non-users of contraceptive,"DHS 2021. UNFPA Global Database, 2025.",SH_FPL_INFMSR,854,F,Y15T49,PT,2025-03-10T00:00:00,2021,62.1
+2021,A,0,Based on both users and non-users of contraceptive,"DHS 2021. UNFPA Global Database, 2025.",SH_FPL_INFMSR,854,F,Y15T49,PT,2025-03-10T00:00:00,2021,40.7

@@ -1,0 +1,10 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2016,A,0,WHO,SH_SUD_ALCOL,854,None,Y_GE15,None,PT,2020-07-06T00:00:00,2016,,1.8
+2016,A,0,WHO,SH_SUD_ALCOL,854,F,Y_GE15,None,PT,2020-07-06T00:00:00,2016,,0.3
+2016,A,0,WHO,SH_SUD_ALCOL,854,M,Y_GE15,None,PT,2020-07-06T00:00:00,2016,,3.4
+2017,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,854,None,None,SUD_ATS,PT,2025-05-12T00:00:00,2021,Subnational,0.55
+2021,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,854,None,None,SUD_ATS,PT,2025-05-12T00:00:00,2021,Subnational,0.57
+2021,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,854,None,None,SUD_COCAINE,PT,2025-05-12T00:00:00,2021,,3.74
+2017,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,854,None,None,SUD_DRUG_TOTAL,PT,2025-05-12T00:00:00,2017,Subnational,1.1
+2017,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,854,F,None,SUD_DRUG_TOTAL,PT,2025-05-12T00:00:00,2017,Subnational,0.03
+2017,A,0,Institute for Health Metrics and Evaluation/Annual Report Questionnaire,SH_SUD_TREAT,854,M,None,SUD_DRUG_TOTAL,PT,2025-05-12T00:00:00,2017,Subnational,1.91

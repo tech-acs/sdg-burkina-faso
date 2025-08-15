@@ -1,0 +1,41 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2005,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,854,PT,2025-03-14T00:00:00,2023,,19.49419
+2006,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,854,PT,2025-03-14T00:00:00,2023,,18.2017
+2007,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,854,PT,2025-03-14T00:00:00,2023,,17.86382
+2010,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,854,PT,2025-03-14T00:00:00,2023,,16.17282
+2011,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,854,PT,2025-03-14T00:00:00,2023,,19.50061
+2012,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,854,PT,2025-03-14T00:00:00,2023,,15.89538
+2013,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,854,PT,2025-03-14T00:00:00,2023,,16.16528
+2014,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,854,PT,2025-03-14T00:00:00,2023,,19.36811
+2015,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,854,PT,2025-03-14T00:00:00,2023,,18.02708
+2017,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,854,PT,2025-03-14T00:00:00,2023,,21.444
+2018,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,854,PT,2025-03-14T00:00:00,2023,,22.66117
+2019,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,854,PT,2025-03-14T00:00:00,2023,,21.65662
+2020,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,854,PT,2025-03-14T00:00:00,2023,,20.99246
+2021,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,854,PT,2025-03-14T00:00:00,2023,,21.39247
+2022,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,854,PT,2025-03-14T00:00:00,2023,,21.9581
+2023,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,854,PT,2025-03-14T00:00:00,2023,,20.2972
+2017,A,0,IMF,SG_XPD_EDUC,854,PT,2025-03-26T00:00:00,2022,Budgetary Central Government Sector,7.142145212
+2018,A,0,IMF,SG_XPD_EDUC,854,PT,2025-03-26T00:00:00,2022,Budgetary Central Government Sector,11.00965199
+2019,A,0,IMF,SG_XPD_EDUC,854,PT,2025-03-26T00:00:00,2022,Budgetary Central Government Sector,6.600564472
+2020,A,0,IMF,SG_XPD_EDUC,854,PT,2025-03-26T00:00:00,2022,Budgetary Central Government Sector,6.911162754
+2021,A,0,IMF,SG_XPD_EDUC,854,PT,2025-03-26T00:00:00,2022,Budgetary Central Government Sector,7.384399128
+2022,A,0,IMF,SG_XPD_EDUC,854,PT,2025-03-26T00:00:00,2022,Budgetary Central Government Sector,5.241891326
+2017,A,0,IMF,SG_XPD_ESSRV,854,PT,2025-03-26T00:00:00,2022,Budgetary Central Government Sector,12.11788112
+2018,A,0,IMF,SG_XPD_ESSRV,854,PT,2025-03-26T00:00:00,2022,Budgetary Central Government Sector,17.79144204
+2019,A,0,IMF,SG_XPD_ESSRV,854,PT,2025-03-26T00:00:00,2022,Budgetary Central Government Sector,11.20435585
+2020,A,0,IMF,SG_XPD_ESSRV,854,PT,2025-03-26T00:00:00,2022,Budgetary Central Government Sector,12.60527798
+2021,A,0,IMF,SG_XPD_ESSRV,854,PT,2025-03-26T00:00:00,2022,Budgetary Central Government Sector,23.78193982
+2022,A,0,IMF,SG_XPD_ESSRV,854,PT,2025-03-26T00:00:00,2022,Budgetary Central Government Sector,9.712403648
+2017,A,0,IMF,SG_XPD_HLTH,854,PT,2025-03-26T00:00:00,2022,Budgetary Central Government Sector,4.639007758
+2018,A,0,IMF,SG_XPD_HLTH,854,PT,2025-03-26T00:00:00,2022,Budgetary Central Government Sector,6.281596588
+2019,A,0,IMF,SG_XPD_HLTH,854,PT,2025-03-26T00:00:00,2022,Budgetary Central Government Sector,3.990234664
+2020,A,0,IMF,SG_XPD_HLTH,854,PT,2025-03-26T00:00:00,2022,Budgetary Central Government Sector,5.23104623
+2021,A,0,IMF,SG_XPD_HLTH,854,PT,2025-03-26T00:00:00,2022,Budgetary Central Government Sector,14.32384089
+2022,A,0,IMF,SG_XPD_HLTH,854,PT,2025-03-26T00:00:00,2022,Budgetary Central Government Sector,3.773252162
+2017,A,0,IMF,SG_XPD_PROT,854,PT,2025-03-26T00:00:00,2022,Budgetary Central Government Sector,0.336728149
+2018,A,0,IMF,SG_XPD_PROT,854,PT,2025-03-26T00:00:00,2022,Budgetary Central Government Sector,0.500193458
+2019,A,0,IMF,SG_XPD_PROT,854,PT,2025-03-26T00:00:00,2022,Budgetary Central Government Sector,0.613556716
+2020,A,0,IMF,SG_XPD_PROT,854,PT,2025-03-26T00:00:00,2022,Budgetary Central Government Sector,0.463068999
+2021,A,0,IMF,SG_XPD_PROT,854,PT,2025-03-26T00:00:00,2022,Budgetary Central Government Sector,2.073699796
+2022,A,0,IMF,SG_XPD_PROT,854,PT,2025-03-26T00:00:00,2022,Budgetary Central Government Sector,0.69726016

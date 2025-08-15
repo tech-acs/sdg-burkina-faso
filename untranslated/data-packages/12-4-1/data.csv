@@ -1,0 +1,15 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2015,A,0,Ministère de l'Environnement et des Ressources Halieutiques,SG_HAZ_CMRBASEL,854,PT,2025-03-21T00:00:00,2020-2024,17.0
+2020,A,0,Ministère de l'Environnement et des Ressources Halieutiques,SG_HAZ_CMRBASEL,854,PT,2025-03-21T00:00:00,2020-2024,20.0
+2025,A,0,Ministère de l'Environnement et des Ressources Halieutiques,SG_HAZ_CMRBASEL,854,PT,2025-03-21T00:00:00,2020-2024,40.0
+2020,A,0,"Pollution Prevention and Environmental Risk Department, Directorate General for Environmental Preservation",SG_HAZ_CMRMNMT,854,PT,2025-03-25T00:00:00,2020-2024,66.67
+2025,A,0,"Pollution Prevention and Environmental Risk Department, Directorate General for Environmental Preservation",SG_HAZ_CMRMNMT,854,PT,2025-03-25T00:00:00,2020-2024,66.67
+2015,A,0,Bureau National Ozone Burkina Faso/MEEA,SG_HAZ_CMRMNTRL,854,PT,2025-03-21T00:00:00,2020-2024,100.0
+2020,A,0,Bureau National Ozone Burkina Faso/MEEA,SG_HAZ_CMRMNTRL,854,PT,2025-03-21T00:00:00,2020-2024,100.0
+2025,A,0,Bureau National Ozone Burkina Faso/MEEA,SG_HAZ_CMRMNTRL,854,PT,2025-03-21T00:00:00,2020-2024,100.0
+2015,A,0,Ministère de l'Environnement et du Cadre de Vie,SG_HAZ_CMRROTDAM,854,PT,2025-03-21T00:00:00,2020-2024,86.0
+2020,A,0,Ministère de l'Environnement et du Cadre de Vie,SG_HAZ_CMRROTDAM,854,PT,2025-03-21T00:00:00,2020-2024,97.0
+2025,A,0,Ministère de l'Environnement et du Cadre de Vie,SG_HAZ_CMRROTDAM,854,PT,2025-03-21T00:00:00,2020-2024,91.8
+2015,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,854,PT,2025-03-21T00:00:00,2020-2024,33.0
+2020,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,854,PT,2025-03-21T00:00:00,2020-2024,25.0
+2025,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,854,PT,2025-03-21T00:00:00,2020-2024,60.0

@@ -1,0 +1,19 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2018,A,0,Total population is restricted to household head and wife due to data limitations.,UEMOA CIV1,SP_LGL_LNDDOC,854,None,PT,2024-11-07T00:00:00,2021,14.45334
+2021,A,0,Total population is restricted to household head and wife due to data limitations.,UEMOA CIV1,SP_LGL_LNDDOC,854,None,PT,2024-11-07T00:00:00,2021,14.66425
+2018,A,0,Total population is restricted to household head and wife due to data limitations.,UEMOA CIV1,SP_LGL_LNDDOC,854,F,PT,2024-11-07T00:00:00,2021,14.31416
+2021,A,0,Total population is restricted to household head and wife due to data limitations.,UEMOA CIV1,SP_LGL_LNDDOC,854,F,PT,2024-11-07T00:00:00,2021,13.9386
+2018,A,0,Total population is restricted to household head and wife due to data limitations.,UEMOA CIV1,SP_LGL_LNDDOC,854,M,PT,2024-11-07T00:00:00,2021,14.64286
+2021,A,0,Total population is restricted to household head and wife due to data limitations.,UEMOA CIV1,SP_LGL_LNDDOC,854,M,PT,2024-11-07T00:00:00,2021,15.71447
+2018,A,0,Total population is restricted to household head and wife due to data limitations.,UEMOA CIV1,SP_LGL_LNDSEC,854,None,PT,2024-11-07T00:00:00,2021,76.26388
+2021,A,0,Total population is restricted to household head and wife due to data limitations.,UEMOA CIV1,SP_LGL_LNDSEC,854,None,PT,2024-11-07T00:00:00,2021,76.19668
+2018,A,0,Total population is restricted to household head and wife due to data limitations.,UEMOA CIV1,SP_LGL_LNDSEC,854,F,PT,2024-11-07T00:00:00,2021,76.34528
+2021,A,0,Total population is restricted to household head and wife due to data limitations.,UEMOA CIV1,SP_LGL_LNDSEC,854,F,PT,2024-11-07T00:00:00,2021,75.60557
+2018,A,0,Total population is restricted to household head and wife due to data limitations.,UEMOA CIV1,SP_LGL_LNDSEC,854,M,PT,2024-11-07T00:00:00,2021,76.14587
+2021,A,0,Total population is restricted to household head and wife due to data limitations.,UEMOA CIV1,SP_LGL_LNDSEC,854,M,PT,2024-11-07T00:00:00,2021,77.08924
+2018,A,0,Total population is restricted to household head and wife due to data limitations.,UEMOA CIV1,SP_LGL_LNDSTR,854,None,PT,2024-11-07T00:00:00,2021,83.00368
+2021,A,0,Total population is restricted to household head and wife due to data limitations.,UEMOA CIV1,SP_LGL_LNDSTR,854,None,PT,2024-11-07T00:00:00,2021,86.5118
+2018,A,0,Total population is restricted to household head and wife due to data limitations.,UEMOA CIV1,SP_LGL_LNDSTR,854,F,PT,2024-11-07T00:00:00,2021,84.74196
+2021,A,0,Total population is restricted to household head and wife due to data limitations.,UEMOA CIV1,SP_LGL_LNDSTR,854,F,PT,2024-11-07T00:00:00,2021,86.93439
+2018,A,0,Total population is restricted to household head and wife due to data limitations.,UEMOA CIV1,SP_LGL_LNDSTR,854,M,PT,2024-11-07T00:00:00,2021,80.6368
+2021,A,0,Total population is restricted to household head and wife due to data limitations.,UEMOA CIV1,SP_LGL_LNDSTR,854,M,PT,2024-11-07T00:00:00,2021,85.90021

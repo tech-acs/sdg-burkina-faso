@@ -1,0 +1,3 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2000,A,0,Coverage of occupational injuries: Reported injuries | Type of rate: Incidence rate (per 100'000 persons insured),ADM-IR - Insurance Records,SL_EMP_FTLINJUR,854,Y_GE15,PER_100000_EMP,2025-03-15T00:00:00,2000,4.4
+2000,A,0,Coverage of occupational injuries: Reported injuries | Type of rate: Incidence rate (per 100'000 persons insured),ADM-IR - Insurance Records,SL_EMP_INJUR,854,Y_GE15,PER_100000_EMP,2025-03-15T00:00:00,2000,1894.74

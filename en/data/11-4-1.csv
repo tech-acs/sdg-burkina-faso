@@ -1,0 +1,6 @@
+Year,OBS_STATUS,UNIT_MULT,BASE_PER,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2019,A,0,2017,Partial data; Does not include regional and local government;Includes only direct expenditure,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CUL_PBPV,854,None,CON_PPP_USD,2025-03-05T00:00:00,2019,0.03174
+2019,A,0,2017,Partial data; Includes cultural heritage only;Does not include regional and local government,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PB,854,None,CON_PPP_USD,2025-03-05T00:00:00,2023,0.02823
+2023,A,0,2017,Partial data; Includes cultural heritage only;Does not include regional and local government,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PB,854,None,CON_PPP_USD,2025-03-05T00:00:00,2023,2.21396
+2019,A,0,2017,Partial data; Includes cultural heritage only,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PB,854,LG_NAT,CON_PPP_USD,2025-03-05T00:00:00,2023,0.02823
+2023,A,0,2017,Partial data; Includes cultural heritage only,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PB,854,LG_NAT,CON_PPP_USD,2025-03-05T00:00:00,2023,2.21396

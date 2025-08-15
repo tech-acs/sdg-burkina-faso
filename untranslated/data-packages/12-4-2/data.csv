@@ -1,0 +1,78 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,ACTIVITY,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,BASE_PER,COMMENT_OBS,Value
+2013,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_EXP,854,None,None,T,2025-03-21T00:00:00,2021,,,44754.02
+2014,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_EXP,854,None,None,T,2025-03-21T00:00:00,2021,,,45567.88
+2015,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_EXP,854,None,None,T,2025-03-21T00:00:00,2021,,,13700.91
+2016,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_EXP,854,None,None,T,2025-03-21T00:00:00,2021,,,8398.88
+2017,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_EXP,854,None,None,T,2025-03-21T00:00:00,2021,,,14975.46
+2018,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_EXP,854,None,None,T,2025-03-21T00:00:00,2021,,,113359.72
+2019,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_EXP,854,None,None,T,2025-03-21T00:00:00,2021,,,5020.32
+2020,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_EXP,854,None,None,T,2025-03-21T00:00:00,2021,,,57286.2
+2021,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_EXP,854,None,None,T,2025-03-21T00:00:00,2021,,,9149.86
+2004,A,0,UNEP / WESR,EN_HAZ_GENGDP,854,None,None,KG_PER_CON_USD,2025-03-21T00:00:00,2011,2015,,5e-05
+2005,A,0,UNEP / WESR,EN_HAZ_GENGDP,854,None,None,KG_PER_CON_USD,2025-03-21T00:00:00,2011,2015,,5e-05
+2006,A,0,UNEP / WESR,EN_HAZ_GENGDP,854,None,None,KG_PER_CON_USD,2025-03-21T00:00:00,2011,2015,,8e-05
+2007,A,0,UNEP / WESR,EN_HAZ_GENGDP,854,None,None,KG_PER_CON_USD,2025-03-21T00:00:00,2011,2015,,5e-05
+2008,A,0,UNEP / WESR,EN_HAZ_GENGDP,854,None,None,KG_PER_CON_USD,2025-03-21T00:00:00,2011,2015,,8e-05
+2009,A,0,UNEP / WESR,EN_HAZ_GENGDP,854,None,None,KG_PER_CON_USD,2025-03-21T00:00:00,2011,2015,,8e-05
+2010,A,0,UNEP / WESR,EN_HAZ_GENGDP,854,None,None,KG_PER_CON_USD,2025-03-21T00:00:00,2011,2015,,0.0
+2011,A,0,UNEP / WESR,EN_HAZ_GENGDP,854,None,None,KG_PER_CON_USD,2025-03-21T00:00:00,2011,2015,,0.0
+2004,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_GENV,854,None,None,T,2025-03-21T00:00:00,2011,,,340.6
+2005,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_GENV,854,None,None,T,2025-03-21T00:00:00,2011,,,365.8
+2006,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_GENV,854,None,None,T,2025-03-21T00:00:00,2011,,,592.9
+2007,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_GENV,854,None,None,T,2025-03-21T00:00:00,2011,,,422.5
+2008,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_GENV,854,None,None,T,2025-03-21T00:00:00,2011,,,654.6
+2009,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_GENV,854,None,None,T,2025-03-21T00:00:00,2011,,,688.5
+2010,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_GENV,854,None,None,T,2025-03-21T00:00:00,2011,,,35.8
+2011,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_GENV,854,None,None,T,2025-03-21T00:00:00,2011,,,18.3
+2013,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_IMP,854,None,None,T,2025-03-21T00:00:00,2021,,Article 59 of the Environmental Code: Law No. 006-2013/AN on the Environmental Code of Burkina Faso (All waste from abroad is presumed to be dangerous).,1748.541
+2014,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_IMP,854,None,None,T,2025-03-21T00:00:00,2021,,Article 59 of the Environmental Code: Law No. 006-2013/AN on the Environmental Code of Burkina Faso (All waste from abroad is presumed to be dangerous).,1726.507
+2015,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_IMP,854,None,None,T,2025-03-21T00:00:00,2021,,Article 59 of the Environmental Code: Law No. 006-2013/AN on the Environmental Code of Burkina Faso (All waste from abroad is presumed to be dangerous).,1621.071
+2016,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_IMP,854,None,None,T,2025-03-21T00:00:00,2021,,Article 59 of the Environmental Code: Law No. 006-2013/AN on the Environmental Code of Burkina Faso (All waste from abroad is presumed to be dangerous).,2061.42
+2017,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_IMP,854,None,None,T,2025-03-21T00:00:00,2021,,Article 59 of the Environmental Code: Law No. 006-2013/AN on the Environmental Code of Burkina Faso (All waste from abroad is presumed to be dangerous).,3681.631
+2018,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_IMP,854,None,None,T,2025-03-21T00:00:00,2021,,Article 59 of the Environmental Code: Law No. 006-2013/AN on the Environmental Code of Burkina Faso (All waste from abroad is presumed to be dangerous).,3328.688
+2019,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_IMP,854,None,None,T,2025-03-21T00:00:00,2021,,Article 59 of the Environmental Code: Law No. 006-2013/AN on the Environmental Code of Burkina Faso (All waste from abroad is presumed to be dangerous).,2819.97
+2020,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_IMP,854,None,None,T,2025-03-21T00:00:00,2021,,Article 59 of the Environmental Code: Law No. 006-2013/AN on the Environmental Code of Burkina Faso (All waste from abroad is presumed to be dangerous).,4385.361
+2021,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_IMP,854,None,None,T,2025-03-21T00:00:00,2021,,Article 59 of the Environmental Code: Law No. 006-2013/AN on the Environmental Code of Burkina Faso (All waste from abroad is presumed to be dangerous).,1563.815
+2004,A,0,UNEP / WESR,EN_HAZ_PCAP,854,None,None,KG,2025-03-21T00:00:00,2011,,,0.02533
+2005,A,0,UNEP / WESR,EN_HAZ_PCAP,854,None,None,KG,2025-03-21T00:00:00,2011,,,0.02636
+2006,A,0,UNEP / WESR,EN_HAZ_PCAP,854,None,None,KG,2025-03-21T00:00:00,2011,,,0.04141
+2007,A,0,UNEP / WESR,EN_HAZ_PCAP,854,None,None,KG,2025-03-21T00:00:00,2011,,,0.02863
+2008,A,0,UNEP / WESR,EN_HAZ_PCAP,854,None,None,KG,2025-03-21T00:00:00,2011,,,0.04307
+2009,A,0,UNEP / WESR,EN_HAZ_PCAP,854,None,None,KG,2025-03-21T00:00:00,2011,,,0.04399
+2010,A,0,UNEP / WESR,EN_HAZ_PCAP,854,None,None,KG,2025-03-21T00:00:00,2011,,,0.00222
+2011,A,0,UNEP / WESR,EN_HAZ_PCAP,854,None,None,KG,2025-03-21T00:00:00,2011,,,0.0011
+2009,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_TRTDISR,854,None,None,PT,2025-03-21T00:00:00,2010,,,1.29267
+2010,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_TRTDISR,854,None,None,PT,2025-03-21T00:00:00,2010,,,31.28492
+2009,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_TRTDISV,854,None,None,T,2025-03-21T00:00:00,2010,,,8.9
+2010,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_HAZ_TRTDISV,854,None,None,T,2025-03-21T00:00:00,2010,,,11.2
+2004,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_MWT_COLLV,854,None,None,T,2025-03-21T00:00:00,2009,,,548500.0
+2005,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_MWT_COLLV,854,None,None,T,2025-03-21T00:00:00,2009,,,585000.0
+2006,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_MWT_COLLV,854,None,None,T,2025-03-21T00:00:00,2009,,,624000.0
+2007,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_MWT_COLLV,854,None,None,T,2025-03-21T00:00:00,2009,,,665700.0
+2008,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_MWT_COLLV,854,None,None,T,2025-03-21T00:00:00,2009,,,710400.0
+2009,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_MWT_COLLV,854,None,None,T,2025-03-21T00:00:00,2009,,,758100.0
+2015,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_MWT_GENV,854,None,None,T,2025-03-21T00:00:00,2021,,,322315.0
+2016,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_MWT_GENV,854,None,None,T,2025-03-21T00:00:00,2021,,,309204.0
+2017,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_MWT_GENV,854,None,None,T,2025-03-21T00:00:00,2021,,,317422.0
+2018,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_MWT_GENV,854,None,None,T,2025-03-21T00:00:00,2021,,,512343.0
+2019,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_MWT_GENV,854,None,None,T,2025-03-21T00:00:00,2021,,,567820.0
+2020,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_MWT_GENV,854,None,None,T,2025-03-21T00:00:00,2021,,,434223.0
+2021,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_MWT_GENV,854,None,None,T,2025-03-21T00:00:00,2021,,,457771.0
+2009,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_MWT_TREATR,854,WT_INCINRT,None,PT,2025-03-21T00:00:00,2009,,,1.17399
+2004,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_MWT_TREATR,854,WT_LANDFIL,None,PT,2025-03-21T00:00:00,2005,,,85.64011
+2005,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_MWT_TREATR,854,WT_LANDFIL,None,PT,2025-03-21T00:00:00,2005,,,88.72
+2009,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_MWT_TREATV,854,WT_INCINRT,None,T,2025-03-21T00:00:00,2010,,,8900.0
+2010,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_MWT_TREATV,854,WT_INCINRT,None,T,2025-03-21T00:00:00,2010,,,11200.0
+2004,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_MWT_TREATV,854,WT_LANDFIL,None,T,2025-03-21T00:00:00,2005,,,469736.0
+2005,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_MWT_TREATV,854,WT_LANDFIL,None,T,2025-03-21T00:00:00,2005,,,519012.0
+2014,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_TWT_GENV,854,None,ISIC4_C,T,2025-03-21T00:00:00,2014,,,27000.0
+2000,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_TWT_GENV,854,None,ISIC4_T,T,2025-03-21T00:00:00,2009,,,424500.0
+2001,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_TWT_GENV,854,None,ISIC4_T,T,2025-03-21T00:00:00,2009,,,452400.0
+2002,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_TWT_GENV,854,None,ISIC4_T,T,2025-03-21T00:00:00,2009,,,482300.0
+2003,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_TWT_GENV,854,None,ISIC4_T,T,2025-03-21T00:00:00,2009,,,514300.0
+2004,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_TWT_GENV,854,None,ISIC4_T,T,2025-03-21T00:00:00,2009,,,548500.0
+2005,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_TWT_GENV,854,None,ISIC4_T,T,2025-03-21T00:00:00,2009,,,585000.0
+2006,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_TWT_GENV,854,None,ISIC4_T,T,2025-03-21T00:00:00,2009,,,624000.0
+2007,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_TWT_GENV,854,None,ISIC4_T,T,2025-03-21T00:00:00,2009,,,665700.0
+2008,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_TWT_GENV,854,None,ISIC4_T,T,2025-03-21T00:00:00,2009,,,710400.0
+2009,A,0,"Institut National de la Statistique, et de la Démographie (INSD)",EN_TWT_GENV,854,None,ISIC4_T,T,2025-03-21T00:00:00,2009,,,758100.0
